@@ -10,9 +10,6 @@
 #include <algorithm> 
 #include <numeric>
 
-#include "Manager.h"
-#include "Trip.h"
-
 
 struct Order {
 	int year_of_booking;

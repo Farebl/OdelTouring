@@ -6,10 +6,7 @@
 #include <stack>
 #include <vector>
 
-import Customer;
-
-class Manager;
-class Trip;
+import CustomerManagerTrip;
 
 struct Order;
 
